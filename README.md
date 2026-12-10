@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hai, aku JUAN 👋
 
-<!--
-**kageyoru3120/kageyoru3120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Content creator yang ngebahas AI dan Web3 buat anak muda Indonesia. Fokus: cara pakai AI untuk karier, cuan, dan produktivitas harian.
 
-Here are some ideas to get you started:
+## Lagi aku kerjakan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 **chatbot-ai-assistant**: chatbot sederhana pakai Claude API untuk brainstorm ide konten
+- - 🪙 **crypto-insights**: catatan dan panduan seputar airdrop dan testnet
+  - - 🎨 **seni**: portofolio dan bio link
+   
+    - ## Hubungi aku
+   
+    - - Instagram: @juan.aicrypto
+      - 
